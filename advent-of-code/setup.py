@@ -1,6 +1,6 @@
 from setuptools import setup
 
 setup(
-    name='adventofcode',
+    name='aoc_utils',
     version='2025.0',
 )
