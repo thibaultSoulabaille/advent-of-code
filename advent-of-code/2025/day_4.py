@@ -1,4 +1,4 @@
-from adventofcode.utils import aoc_utils, check_time
+from aoc_utils import aoc_utils
 
 
 def preprocess_input(input_: list[str]) -> list[list[int]]:
@@ -14,7 +14,7 @@ def count_grid(grid: list[list[int]]) -> int:
     return sum([sum(row) for row in grid])
 
 
-@check_time
+@aoc_utils.check_time
 def part_1(input_: list[str]) -> int:
     res = 0
 
@@ -49,7 +49,7 @@ def part_1(input_: list[str]) -> int:
     return res
 
 
-@check_time
+@aoc_utils.check_time
 def part_2(input_: list[str]) -> int:
     res = 0
 

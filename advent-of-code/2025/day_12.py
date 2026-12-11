@@ -1,4 +1,4 @@
-from adventofcode.utils import aoc_utils, check_time
+from aoc_utils import aoc_utils
 
 
 def preproc_shape(shape_str: list[str]) -> list[list[int]]:
@@ -43,7 +43,7 @@ def check_region_area(region_size, shapes_idx, shapes) -> bool:
     return needed_area <= region_size[0] * region_size[1]
 
 
-@check_time
+@aoc_utils.check_time
 def part_1(input_: str) -> int:
     res = 0
     shapes, regions = preproc_input(input_)

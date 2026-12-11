@@ -1,9 +1,9 @@
 from functools import lru_cache
 
-from adventofcode.utils import aoc_utils, check_time
+from aoc_utils import aoc_utils
 
 
-@check_time
+@aoc_utils.check_time
 def day_11(input_: list[str]) -> tuple[int, int]:
     devices_paths = {line.split(":")[0]: line.split(":")[1].split() for line in input_}
 

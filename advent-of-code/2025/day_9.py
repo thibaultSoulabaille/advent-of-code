@@ -1,9 +1,9 @@
 from itertools import combinations, pairwise
 
-from adventofcode.utils import aoc_utils, check_time
+from aoc_utils import aoc_utils
 
 
-@check_time
+@aoc_utils.check_time
 def part_1(input_: list[str]) -> int:
     tiles = [list(map(int, line.split(","))) for line in input_]
 
@@ -13,7 +13,7 @@ def part_1(input_: list[str]) -> int:
     )
 
 
-@check_time
+@aoc_utils.check_time
 def part_2(input_: list[str]) -> int:
     tiles = [list(map(int, line.split(","))) for line in input_]
 

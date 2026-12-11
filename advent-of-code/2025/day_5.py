@@ -1,4 +1,4 @@
-from adventofcode.utils import aoc_utils, check_time
+from aoc_utils import aoc_utils
 
 
 def preprocess_input_1(input_: str) -> tuple[list[str], list[str]]:
@@ -23,7 +23,7 @@ def check_id(id_: str, id_ranges: list[str]) -> int:
     return 0
 
 
-@check_time
+@aoc_utils.check_time
 def part_1(input_: str) -> int:
     id_ranges, ids = preprocess_input_1(input_)
     res = sum(map(lambda id_: check_id(id_, id_ranges), ids))
@@ -31,7 +31,7 @@ def part_1(input_: str) -> int:
     return res
 
 
-@check_time
+@aoc_utils.check_time
 def part_2(input_: str) -> int:
     id_ranges = preprocess_input_2(input_)
 

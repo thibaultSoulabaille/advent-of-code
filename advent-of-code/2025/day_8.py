@@ -1,14 +1,14 @@
 from itertools import combinations
 from math import sqrt
 
-from adventofcode.utils import aoc_utils, check_time
+from aoc_utils import aoc_utils
 
 
 def dist(x: list[int], y: list[int]):
     return sqrt((x[0] - y[0]) ** 2 + (x[1] - y[1]) ** 2 + (x[2] - y[2]) ** 2)
 
 
-@check_time
+@aoc_utils.check_time
 def part_1(input_: list[str]) -> int:
     box_list = list(map(lambda box: list(map(int, box.split(","))), input_))
     idx_list = list(range(len(box_list)))
@@ -58,7 +58,7 @@ def part_1(input_: list[str]) -> int:
     return len(box_cirtcuit[0]) * len(box_cirtcuit[1]) * len(box_cirtcuit[2])
 
 
-@check_time
+@aoc_utils.check_time
 def part_2(input_: list[str]) -> int:
     box_list = list(map(lambda box: list(map(int, box.split(","))), input_))
     idx_list = list(range(len(box_list)))

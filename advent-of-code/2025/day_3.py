@@ -1,9 +1,9 @@
 from itertools import combinations
 
-from adventofcode.utils import aoc_utils, check_time
+from aoc_utils import aoc_utils
 
 
-@check_time
+@aoc_utils.check_time
 def part_1(input_: list[str]) -> int:
     res = 0
     for bank in input_:
@@ -16,7 +16,7 @@ def part_1(input_: list[str]) -> int:
     return res
 
 
-@check_time
+@aoc_utils.check_time
 def part_2(input_: list[str]) -> int:
     res = 0
     len_jolt = 12
