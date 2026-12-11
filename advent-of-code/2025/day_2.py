@@ -1,5 +1,7 @@
 from aoc_utils import aoc_utils
 
+from aoc_utils.utils import split_string_by_block
+
 
 @aoc_utils.check_time
 def part_1(input_: list[str]) -> int:
