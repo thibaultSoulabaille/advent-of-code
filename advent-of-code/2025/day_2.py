@@ -1,5 +1,4 @@
-import utils.aoc_utils as aoc_utils
-from utils import split_string_by_block, check_time
+from adventofcode.utils import aoc_utils, check_time, split_string_by_block
 
 
 @check_time

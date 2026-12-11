@@ -1,5 +1,4 @@
-import utils.aoc_utils as aoc_utils
-from utils import check_time
+from adventofcode.utils import aoc_utils, check_time
 
 
 def preprocess_input_1(input_: str) -> tuple[list[str], list[str]]:
